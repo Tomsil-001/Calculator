@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calc">
+        <h1>CALCULATOR</h1>
+        <input type="text" name="" id="" size="4" class="value1" >       
+
+
+           <select name="" id="" class="arithmetics" >
+            <option value="+"><button>+</button></option>
+            <option value="x"><button>x</button></option>
+            <option value="/"><button>/</button></option>
+             <option value="%"><button>%</button></option>
+            <option value="-"><button>-</button></option>
+           </select>
+           <input type="text" name="" id="" size="4" class="value2" >
+           <button onclick="product()">=</button>
+           <input type="text" name="" id="" size="4" class="result" disabled>
+    </div>
+    <button onclick="document.querySelector('')" >click me</button>
+
+    <script>
+        let value1= document.querySelector(".value1");
+        let value2= document.querySelector(".value2");
+        let arithmetics= document.querySelector(".arithmetics");
+        let result= document.querySelector(".result");
+
+        function product(){
+            if (arithmetic.value === "+" )  {
+          result.value= Number(value1.value) + Number(value2.value);
+          console.log (value1.value ) + ( value2.value);
+        }
+
+         else if (arithmetic.value === "x" )  {
+          result.value= Number(value1.value) * Number(value2.value);
+          console.log (value1.value) * (value2.value);
+        }
+
+        else if (arithmetic.value === "/" )  {
+          result.value= Number(value1.value)  / Number(value2.value);
+          console.log (value1.value ) / (value2.value);
+        }
+
+         else if (arithmetic.value === "%" ) {
+          result.value= Number(value1.value) % Number(value2.value);
+          console.log (value1.value ) % (value2.value);
+        }
+
+        else{
+          result.value= Number(value1.value ) - Number(value2.value)
+          console.log (value1.value) -( value2.value);
+        }
+      }
+
+                //  function productNumbers(x,y){
+        //    return console.log(x+y);
+        //  }
+
+        //  productNumbers(20,5);
+        //  productNumbers(5,4);
+
+        let person = {
+          firstName : "Ade",
+          lastName : "olu",
+          age : "20",
+          department : "computer science",
+          fullname : function(){
+             console.log(this.firstName + " " + this.lastName)
+          },
+          walk : function(){
+            console.log(`I ${this.firstName} ${this.lastName} is walking now🚶‍♂️)
+          }
+
+        }
+            </script>
+</body>
+</html>

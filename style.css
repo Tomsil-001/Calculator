@@ -1,0 +1,21 @@
+*{
+    outline: none;
+    /* background-color: black; */
+}
+
+.calc{
+color: black;
+width: 39%;
+margin: auto;
+margin-top: 50px;
+}
+
+.value1{
+    padding: 20px 30px 10px 30px;
+}
+
+.value2{
+    padding: 20px 30px 10px 30px;
+}
+
+.result{padding: 20px 30px 10px 30px;}
